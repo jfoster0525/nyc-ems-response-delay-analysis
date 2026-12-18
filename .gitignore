@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local DuckDB databases
+*.duckdb
+*.duckdb.wal
+
+# Old development files
+clutered_files/
