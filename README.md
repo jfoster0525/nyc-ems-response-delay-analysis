@@ -20,6 +20,23 @@ An interactive Streamlit dashboard allows users to explore response-time pattern
 
 A response delay is defined as exceeding 12 minutes for the purposes of this project. This is not presented as an official NYC EMS performance standard
 
+### Data Source and Attribution
+
+The original dataset was obtained from [NYC Open Data — EMS Incident Dispatch Data](https://data.cityofnewyork.us/Public-Safety/EMS-Incident-Dispatch-Data/76xm-jjuj), published by the City of New York.
+
+- **Dataset:** EMS Incident Dispatch Data
+- **Source:** NYC Open Data / FDNY
+- **Dataset ID:** 76xm-jjuj
+- **Period analyzed:** January 1–31, 2025
+- **Original records:** 137,643 incidents
+
+The data originates from the FDNY EMS Computer Aided Dispatch system and contains information about emergency incidents, dispatch activity, and response times.
+
+The January 2025 records were extracted, cleaned, and transformed for this project. All statistical analyses, engineered features, machine learning models, and visualizations were developed independently.
+
+This project is an independent educational analysis and is not affiliated with or endorsed by NYC Open Data or the FDNY.
+
+
 ## Technologies
 
 - SQL and DuckDB — Data exploration, cleaning, and feature engineering
