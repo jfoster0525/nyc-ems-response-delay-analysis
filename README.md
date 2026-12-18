@@ -121,6 +121,7 @@ This improvement came with more false-positive predictions, demonstrating the tr
 
 The adjusted Logistic Regression model was selected as the final candidate because identifying delayed incidents was prioritized.
 
+
 ## Selected Visualizations
 
 ### Borough Response Times
@@ -138,6 +139,7 @@ The adjusted Logistic Regression model was selected as the final candidate becau
 ### Model Performance Comparison
 
 ![Model Performance](figures/model_performance_comparison.png)
+
 
 ## Installation and Setup
 
