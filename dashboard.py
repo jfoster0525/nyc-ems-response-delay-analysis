@@ -25,9 +25,11 @@ folder = Path(__file__).resolve().parent
 
 @st.cache_data
 def load_data():
-    con = duckdb.connect(str(folder / "ems_project.duckdb"), read_only=True)
-    data = con.execute("SELECT * FROM ems_features").df()
-    con.close()
+    data = pd.read_csv(
+        folder / "results" / "dashboard_data.csv.gz",
+        compression="gzip",
+        parse_dates=["incident_timestamp"]
+    )
     return data
 
 df = load_data()
